@@ -1,0 +1,7 @@
+csrw menvcfg, PMM in M-mode; menvcfg & (PMM mask 0x300000000) read back:
+  PMM = 10: 0000000200000000   expected 0000000000000000   <-- wrong
+  PMM = 11: 0000000300000000   expected 0000000000000000   <-- wrong
+Simulation ended with error code     2
+[205597] %Error: l2_behav.sv:670: Assertion failed in TOP.sim_top.l2_inst.unnamedblk2
+%Error: simulator/models/./hdl/l2_behav.sv:670: Verilog $stop
+Aborting...

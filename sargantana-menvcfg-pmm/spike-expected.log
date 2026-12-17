@@ -1,0 +1,4 @@
+csrw menvcfg, PMM in M-mode; menvcfg & (PMM mask 0x300000000) read back:
+  PMM = 10: 0000000000000000   expected 0000000000000000
+  PMM = 11: 0000000000000000   expected 0000000000000000
+spike exit code 0

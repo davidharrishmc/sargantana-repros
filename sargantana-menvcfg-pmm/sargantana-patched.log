@@ -1,0 +1,7 @@
+csrw menvcfg, PMM in M-mode; menvcfg & (PMM mask 0x300000000) read back:
+  PMM = 10: 0000000000000000   expected 0000000000000000
+  PMM = 11: 0000000000000000   expected 0000000000000000
+Run finished correctly
+- simulator/models/./hdl/l2_behav.sv:661: Verilog $finish
+AMOLOAD summary: 0 loads sent while an AMO was in flight
+AMOBYPASS summary: 0 loads issued past an AMO in the store buffer
