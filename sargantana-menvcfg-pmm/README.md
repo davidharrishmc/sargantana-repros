@@ -1,5 +1,7 @@
 # menvcfg.PMM is writable although Smnpm is not implemented
 
+Reproducer for [csr#18](https://github.com/bsc-loca/csr/issues/18).
+
 Found by the RISC-V architectural tests ([riscv-arch-test](https://github.com/riscv/riscv-arch-test) Sm_mcsr_access and
 Sm_mcsr_walk).
 

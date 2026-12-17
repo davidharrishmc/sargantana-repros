@@ -1,5 +1,7 @@
 # sstatus.MXR makes an execute-only G-stage leaf readable for an implicit VS-stage page-table read
 
+Reproducer for [sargantana#184](https://github.com/bsc-loca/sargantana/issues/184).
+
 Found by the RISC-V architectural tests ([riscv-arch-test](https://github.com/riscv/riscv-arch-test)
 Sv_H_sv39x4_implicit_mxr, `cp_implicit_mxr`).
 

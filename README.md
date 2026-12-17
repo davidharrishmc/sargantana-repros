@@ -27,3 +27,5 @@ Standalone reproducers for issues filed against [bsc-loca/sargantana](https://gi
 | [sargantana#142](https://github.com/bsc-loca/sargantana/issues/142) | [sargantana-htval-wide-gpa](sargantana-htval-wide-gpa/) |
 | [sargantana#145](https://github.com/bsc-loca/sargantana/issues/145) | [sargantana-wrongpath-io-fetch](sargantana-wrongpath-io-fetch/) |
 | [sargantana#142](https://github.com/bsc-loca/sargantana/issues/142) (core_tile v4.0 fetch) | [sargantana-v4-fetch-htval-bit40](sargantana-v4-fetch-htval-bit40/) |
+| [csr#18](https://github.com/bsc-loca/csr/issues/18) | [sargantana-menvcfg-pmm](sargantana-menvcfg-pmm/) |
+| [sargantana#184](https://github.com/bsc-loca/sargantana/issues/184) | [sargantana-g-implicit-mxr](sargantana-g-implicit-mxr/) |
